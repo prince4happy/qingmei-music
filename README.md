@@ -21,6 +21,10 @@
 
 ## 下载
 
+最新版本：v1.0.27
+
+- GitHub Release 下载：https://github.com/prince4happy/qingmei-music/releases/tag/v1.0.27
+
 请通过百度网盘下载青梅音乐：
 
 - 下载链接：https://pan.baidu.com/s/1kpgoFSpNlqmnmWVjiyaf_g?pwd=ysab
